@@ -198,6 +198,8 @@ namespace BookFinderApp
             }
 
             return result; // -1 if not found
+            // test change to trigger commit
+
         }
     }
 }
